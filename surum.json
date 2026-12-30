@@ -1,9 +1,9 @@
 {
-  "kod": 9,
-  "surum": "1.9",
+  "kod": 10,
+  "surum": "2.0",
   "notlar": [
-    "Bilgisayarda mevzuat metinleri tam ekran ve okunaklı açılır",
-    "Bilgisayarda döviz kuru düzeltildi",
-    "Merkez Bankasına ulaşılamazsa yaklaşık kur gösterilir"
+    "Yeni sekme: Beyanname sorgulama",
+    "E-posta metnini yapıştırınca beyanname numaraları bulunur",
+    "Numaralar notlarıyla birlikte cihazda saklanır"
   ]
 }
