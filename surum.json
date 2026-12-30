@@ -1,9 +1,9 @@
 {
-  "kod": 8,
-  "surum": "1.8",
+  "kod": 9,
+  "surum": "1.9",
   "notlar": [
-    "Mevzuat metinleri uygulamanın içinde açılır ve cihaza kaydedilir",
-    "Döviz kuru yazısı beyaz oldu",
-    "Yeni sürüm çıkınca telefona bildirim gelir"
+    "Bilgisayarda mevzuat metinleri tam ekran ve okunaklı açılır",
+    "Bilgisayarda döviz kuru düzeltildi",
+    "Merkez Bankasına ulaşılamazsa yaklaşık kur gösterilir"
   ]
 }
