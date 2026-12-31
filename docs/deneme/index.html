@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>MevzuatSor</title>
+<link rel="apple-touch-icon" href="ikon180.png"><link rel="icon" href="ikon192.png"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MevzuatSor"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:'Dancing Script';font-weight:400 700;src:url(imza-ext.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-024F}@font-face{font-family:'Dancing Script';font-weight:400 700;src:url(imza.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+
+@font-face{font-family:Outfit;font-weight:100 900;font-display:swap;src:url(outfit-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+@font-face{font-family:Outfit;font-weight:100 900;font-display:swap;src:url(outfit-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+:root{color-scheme:dark;--bg:#000;--ink:#f6f6f6;--mut:#b4b4b4;--line:#303030;--sky:#2e2e2e;--soft:#171717;--hot:#ff7a1a;--hotink:#ffa566;--field:#fff}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+.k{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.b{border:1px solid var(--line);background:var(--bg);border-radius:8px;min-height:44px;padding:8px 14px;font-weight:500}
+.b:hover{border-color:var(--ink)}
+mark{background:none;color:inherit;font-weight:600;box-shadow:inset 0 -.42em color-mix(in srgb,var(--hot) 34%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><script>window.GTWEB=1</script><script src="misafir.js"></script>
+<style>
+header{background:#000;border-bottom:1px solid var(--line);padding-block:22px 20px}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-bottom:10px}#mac{justify-self:start;width:48px;height:48px;padding:0;border:0;background:none;display:grid;place-content:center;gap:6px;margin-inline-start:-10px}#mac i{display:block;width:26px;height:3px;border-radius:2px;background:var(--ink)}#hsb{justify-self:end}#bas{position:relative;text-align:center}#bas h1{white-space:nowrap}
+h1{font-size:clamp(30px,5vw,42px);font-weight:600}
+#ukur{position:absolute;inset-inline-start:calc(100% + 16px);top:50%;transform:translateY(-50%);display:flex;gap:0 12px;border:0;background:none;padding:6px 0;color:#fff;font:600 14px/1.35 Inter,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}#ukur:hover{text-decoration:underline}
+@media(max-width:900px){#ukur{position:static;transform:none;margin:0 auto;justify-content:center;font-size:13px;min-height:32px;padding:0 8px}}@media(max-width:400px){h1{font-size:24px}h1 .imza{font-size:12px;margin-inline-start:5px}}@media(max-width:345px){h1{font-size:21px}h1 .imza{font-size:10px;margin-inline-start:4px}}
+#menu#menu{position:fixed;inset:0 auto 0 0;margin:0;width:min(86vw,330px);max-width:none;height:100vh;height:100dvh;max-height:none;border:0;border-inline-end:1px solid var(--line);border-radius:0;background:#0d0d0d;color:var(--ink);padding:10px 0 24px;overflow:auto}#menu::backdrop{background:#000a}#menu .mb{display:flex;justify-content:space-between;align-items:center;padding:0 8px 6px 20px;font:600 20px/1.2 Outfit,sans-serif}#menu .mb button{border:0;background:none;min-height:48px;padding:0 12px;font-weight:600}
+.nav h2{font:500 14px/1.3 Inter,sans-serif;color:var(--mut);margin:0;padding:16px 20px 4px}.nav button{display:block;width:100%;text-align:start;border:0;border-inline-start:4px solid transparent;border-radius:0;background:none;padding:0 16px;min-height:48px;font-size:17px;font-weight:600}.nav button:hover{background:#1c1c1c}.nav [aria-current=true]{border-color:var(--hot);background:#1c1c1c}#sek{font-size:22px;margin:0 0 10px;font-weight:600}
+#ulke{flex:0 1 230px;height:60px;border:0;border-radius:10px;background:var(--field);padding:0 12px;text-overflow:ellipsis}
+header .b{background:transparent;border-color:currentColor}
+.ara{display:flex;gap:10px;flex-wrap:wrap}
+#q{flex:1 1 280px;height:60px;border:0;border-radius:10px;background:var(--field);padding:0 18px;font-size:20px}
+#q::placeholder{color:#666}
+input,select{color-scheme:light;color:#111!important;background-color:#fff!important}select:disabled,input:disabled{opacity:.55}
+.imza{font:700 13px/1.2 "Dancing Script",cursive;color:var(--hot);margin-inline-start:8px;display:inline-block;vertical-align:middle;transform:rotate(-3deg);white-space:nowrap}
+#fasil{flex:0 1 230px;height:60px;border:0;border-radius:10px;background:var(--field);padding:0 12px;text-overflow:ellipsis}
+#orn{display:flex;gap:6px 16px;flex-wrap:wrap;margin-top:10px}
+#orn button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){#orn{flex-wrap:nowrap;overflow-x:auto}#orn button{flex:none}#fasil,#ulke{flex:1 1 40%;height:48px}#q{height:54px}}
+</style>
+<header><div class="w">
+<div class="top"><button id="mac" aria-label="Menüyü aç" aria-haspopup="dialog"><i></i><i></i><i></i></button><div id="bas"><h1>MevzuatSor<span class="imza" aria-label="İmza: ALİADIGÜZEL">ALİADIGÜZEL</span></h1><button id="ukur" hidden></button></div></div>
+<h2 id="sek">Tarife arama</h2>
+<div class="ara"><input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Ürün adı veya GTİP kodu" placeholder="Ürün adı veya kod yazın"><select id="fasil" aria-label="Fasıl süzgeci"><option value="">Tüm fasıllar</option></select><select id="ulke" aria-label="Karşı ülke"><option value="">Ülke seçin</option></select></div>
+<div id="orn"></div>
+</div></header>
+<dialog id="menu" aria-label="Menü"><div class="mb"><span>Menü</span><button id="mka">Kapat</button></div><nav class="nav" aria-label="Bölümler"><h2>Tarife</h2><button data-mod="ara">Tarife arama</button><button data-mod="eski">Değişen kodlar</button><button data-mod="btb">BTB kararları</button><h2>İthalat ve ihracat işlemleri</h2><button data-mod="vergi">Vergi hesaplama</button><button data-mod="yasak">Yasak ve izinler</button><button data-mod="beyan">Beyanname sorgulama</button><h2>Bilgi</h2><button data-mod="mevzuat">Mevzuat</button><button data-mod="fayda">Faydalı bilgiler</button><h2>Kayıtlarım</h2><button data-mod="liste" id="lbtn">Listem</button></nav></dialog>
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:0 36px;padding-block:20px 48px}
+#durum{color:var(--mut);margin:0 0 6px}
+.g{padding-block:18px;border-bottom:1px solid var(--line)}
+.gb{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;width:100%;border:0;background:none;text-align:start;padding:4px 0 8px;font-size:15px;color:var(--mut)}
+.gb .k{color:var(--ink);font:600 20px/1.2 Outfit,sans-serif}
+.gb:hover span:last-child{text-decoration:underline}
+.kes{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.r{display:grid;grid-template-columns:172px minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;width:100%;min-height:44px;border:0;border-radius:8px;background:none;text-align:start;padding:10px 12px;margin-inline:-12px;width:calc(100% + 24px)}
+.r:hover{background:var(--soft)}.r[aria-current=true]{background:var(--soft);box-shadow:inset 0 0 0 2px var(--sky)}
+.r small{font-size:14px;color:var(--mut);display:block}
+.et{font-size:13px;color:var(--hotink);font-weight:600;white-space:nowrap}
+.dh{border:0;background:none;color:inherit;text-decoration:underline;min-height:44px;padding:0;font-weight:500}
+@media(max-width:560px){.r{grid-template-columns:minmax(0,1fr) auto}.r>:nth-child(2){grid-column:1/-1;grid-row:2}}
+#fas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:0 28px}
+#fas button{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px;align-items:start;border:0;border-bottom:1px solid var(--line);background:none;text-align:start;padding:11px 0;font-size:15px}
+#fas b{font:600 22px/1.05 Outfit,sans-serif}#fas button:hover{background:var(--soft)}
+#det{scroll-margin-top:12px}
+.kod{font:600 clamp(27px,4vw,36px)/1.1 Outfit,sans-serif;font-variant-numeric:tabular-nums;margin:0 0 12px;overflow-wrap:anywhere}
+.kis{margin:-4px 0 12px;font-size:16px;font-weight:500}
+.sat{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ana{background:var(--hot);border-color:var(--hot);color:#10223a;font-weight:600}
+.yol{list-style:none;margin:0 0 14px;padding:0}.yol li{padding:5px 0 5px calc(var(--d)*14px);color:var(--mut);font-size:15px}
+.yol li:last-child{color:var(--ink);font-size:18px;font-weight:600;line-height:1.35}
+.bil{margin:0 0 16px;padding:0}.bil div{display:flex;gap:10px;font-size:15px}.bil dt{color:var(--mut);flex:0 0 84px}.bil dd{margin:0}
+#det h3{font-size:20px;margin:24px 0 8px}
+.agac button,.agac p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;width:100%;border:0;border-bottom:1px solid var(--line);background:none;text-align:start;margin:0;padding:10px 6px 10px calc(6px + var(--d)*13px);font-size:15px}
+.agac p{color:var(--mut)}.agac button:hover{background:var(--soft)}.agac [aria-current=true]{background:var(--soft);font-weight:600}
+.agac .k{font-size:14px}
+.btb{border-bottom:1px solid var(--line);padding:10px 0;font-size:15px}.btb p{margin:0 0 4px}.btb small{font-size:14px;color:var(--mut)}
+details{margin-top:20px;border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding:11px 0;font-weight:600}
+.not p{margin:0 0 8px;font-size:15px;max-width:70ch}
+#geri{margin-bottom:16px}
+.sek{display:flex;gap:2px;border-bottom:2px solid var(--line);margin:18px 0 4px}
+.sek button{flex:1 1 auto;font-size:15px;border:0;background:none;min-height:46px;font-weight:600;border-radius:8px 8px 0 0;padding:8px 4px}
+.sek button:hover{background:var(--soft)}.sek [aria-selected=true]{background:var(--sky);box-shadow:0 2px 0 var(--hot)}
+.kr{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.kr p{margin:2px 0}.kr small{font-size:14px;color:var(--mut)}
+.et2{display:inline-block;border-radius:6px;padding:1px 9px;font-size:14px;font-weight:600;background:var(--soft);margin-inline-end:6px}
+.et2.yasak{background:#b3261e;color:#fff}.et2.izin,.et2.fon{background:var(--hot);color:#10223a}.et2.denetim,.et2.kayit{background:var(--sky)}
+.bel{margin:0;padding-inline-start:20px;font-size:15px}.bel li{margin:5px 0}
+.ipucu{font-size:14px;color:var(--mut);margin:6px 0 10px}
+.alan{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px 12px;margin:10px 0}
+.alan label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
+.alan input,.alan select{width:100%;height:46px;border:1px solid var(--mut);border-radius:8px;background:var(--field);color:var(--ink);padding:0 10px;font-size:16px}
+.alan [aria-invalid=true]{border:2px solid #d0342c}
+.son{background:var(--soft);border-radius:10px;padding:14px 16px;margin-top:12px}.son div{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:3px 0;font-variant-numeric:tabular-nums}
+.son .top2{font:600 21px/1.3 Outfit,sans-serif;border-top:1px solid var(--mut);margin-top:6px;padding-top:8px}.son p{margin:8px 0 0;font-size:14px}.uy{color:var(--hotink);font-weight:600}
+.oz{width:100%;border-collapse:collapse;font-size:15px}.oz th{text-align:start;font-weight:500;color:var(--mut);width:34%;vertical-align:top}.oz th,.oz td{padding:9px 8px 9px 0;border-bottom:1px solid var(--line)}.oz td:last-child{width:44px;padding:0;text-align:end}.oz .dh{font-size:15px}
+.mg{margin:0;border-top:1px solid var(--line)}.mg summary{font:600 18px/1.3 Outfit,sans-serif;padding:13px 0}.mv{display:flex;flex-direction:column;gap:2px;padding:10px 0 10px 14px;border-bottom:1px solid var(--line);font-size:15px;align-items:flex-start}.mv a,.mv .dh{font-weight:600;min-height:0;text-align:start}.mv span{color:var(--mut);font-size:14px}.mv.en{padding-inline-start:0}.fb{font-size:20px;margin:22px 0 6px}.kt td:nth-child(n+2),.kt th:nth-child(n+2){text-align:end;width:auto;padding:9px 0 9px 10px;font-variant-numeric:tabular-nums}.kt small{color:var(--mut)}
+#by-m{display:block;width:100%;min-height:92px;border:0;border-radius:10px;padding:14px 16px;font:inherit;font-size:18px;background:#fff;color:#111;color-scheme:light;resize:vertical}#by-m::placeholder{color:#666}.by{padding:14px 0;border-bottom:1px solid var(--line)}.by .k{font-size:19px;overflow-wrap:anywhere;white-space:normal}.by small{display:block;font-size:14px;color:var(--mut);margin:2px 0 8px}.by input{width:100%;height:44px;border:0;border-radius:8px;padding:0 12px;font-size:16px;margin-bottom:10px}.by .sat{margin:0}
+.suz{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.suz [aria-pressed=true]{background:var(--sky);border-color:var(--sky)}
+.kls{display:flex;flex-wrap:wrap;gap:0 14px}.kls button{border:0;background:none;padding:0;min-height:44px;text-decoration:underline;font-size:14px}
+@media(min-width:900px){main.iki{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}main.iki #det{position:sticky;top:0;max-height:100vh;overflow:auto;padding:4px 6px 30px 28px;border-inline-start:1px solid var(--line);align-self:start}#geri{display:none}}
+@media(max-width:899px){main.iki #sol{display:none}}
+footer{background:var(--soft);padding-block:22px 28px;font-size:15px}footer p{margin:0 0 8px;max-width:80ch}
+#ses{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+<main class="w" id="m">
+<section id="sol" aria-label="Sonuçlar"><p id="durum">Tarife cetveli yükleniyor…</p><div id="son"></div></section>
+<section id="det" aria-label="Kod ayrıntısı" hidden></section>
+</main>
+<footer><div class="w">
+<p id="surum"><b>Cetvel sürümü:</b> 2026 (10781 sayılı Karar), 11 Temmuz 2026 tarihli 11507 sayılı değişiklik işlenmiş hâli. 2027 cetveli henüz bu sürümde yok: 1 Ocak 2027'den sonraki işlemlerde kodu yeni cetvelden doğrulayın.</p>
+<p><b>İhracat ve ithalat bölümü:</b> yasak ve izin listeleri 96/31 ve 2006/7 sayılı tebliğlerden (2006/7 için Eylül 2025 değişikliği dahil), ithalat denetimleri 2026 tebliğlerinden, ülke grupları Ticaret Bakanlığının serbest ticaret anlaşması listesinden derlendi. Sonradan çıkan değişiklikler eksik olabilir. “Olası” yazan satırlar konu eşleşmesidir, kod listesi değildir. Bir satır görünmemesi izin gerekmediği anlamına gelmez.</p>
+<p><b>Bu uygulama hiçbir kamu kurumuna ait değildir ve Ticaret Bakanlığı ile bağlantısı yoktur.</b> Resmî kaynak değildir; gümrük vergisi oranlarını içermez, hesaplamada siz girersiniz. İlave gümrük vergisinde yalnızca “Diğer Ülkeler” sütunu vardır (2026, Temmuz değişikliği dahil; Ağustos 2026 derlemesi). Beyandan önce <a href="https://www.resmigazete.gov.tr/eskiler/2025/12/20251230M1-2.pdf">2026 cetveli</a>, <a href="https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-8.pdf">Temmuz değişikliği</a> ve <a href="https://uygulama.gtb.gov.tr/BTBBasvuru/Btbler">BTB portalı</a> üzerinden kontrol edin.</p>
+<p>Veri: <a href="https://github.com/adincer/gtip-data">gtip-data</a> (cetvel), <a href="https://github.com/ytalharabaci/yapay-zeka-gtip-tespiti">yapay-zeka-gtip-tespiti</a> (BTB kararları, fasıl notları; BTB kararlarının aslı <a href="https://uygulama.gtb.gov.tr/BTBBasvuru/Btbler">Ticaret Bakanlığı BTB sayfasındadır</a>), <a href="https://github.com/datasets/harmonized-system">harmonized-system</a> (İngilizce HS tanımları), <a href="https://github.com/ahmet96037-oss/-N-TEDAR-K">-N-TEDAR-K</a> (İGV oranları).</p>
+</div></footer>
+<div id="ses" role="status"></div>
+<script>if(window.Telefon)Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>Telefon.kopyala(t)}});function geriBas(){if(window.okurGeri&&okurGeri())return 1;if(document.documentElement.classList.contains('kilit')&&!document.querySelector('dialog[open]'))return 0;const h=[...document.querySelectorAll('dialog[open]')].pop();if(h){h.close();return 1}if(!document.getElementById('det').hidden){document.getElementById('geri').click();return 1}const n=document.querySelector('.nav [aria-current=true]');if(n&&n.dataset.mod!='ara'){document.querySelector('[data-mod=ara]').click();return 1}return 0}</script>
+<script src="guncelle.js"></script>
+<script src="arama.js"></script>
+<script src="kurallar.js"></script>
+<script src="hesap.js"></script>
+<script src="ulkeler.js"></script>
+<script src="mevzuat.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtip.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('gtip.'+k,JSON.stringify(v))}catch{}}};
+const tarih=d=>d.split('-').reverse().join('.');
+let E=null,eski=new Map,notlar=null,btbBy=new Map,sec=-1,mod='ara',acik=new Set,used=[],liste=store.get('liste',[]),tm,sekme=store.get('sekme2','ozet'),ulke=store.get('ulke',''),ysuz='yasak';
+if(!['ozet','vergi','tarife','ih','it'].includes(sekme))sekme='ozet';if(!UL.has(ulke))ulke='';
+$('ulke').insertAdjacentHTML('beforeend',Object.values(UGRUP).map(g=>`<optgroup label="${g.ad}">${g.l.split(',').map(u=>`<option>${u}</option>`).join('')}</optgroup>`).join(''));$('ulke').value=ulke;
+if(!Array.isArray(liste))liste=[];
+const ORN=['kahve makinesi','bluetooth kulaklık','pamuklu tişört','paslanmaz çelik boru','8471.30','8517.13.00.00.11 6109.10.00.00.00'];
+$('orn').innerHTML=ORN.map(o=>`<button>${o}</button>`).join('');
+
+async function getir(f,on){const r=await fetch(f);if(!r.ok)throw Error(f);if(!on||!r.body)return r.json();
+  const rd=r.body.getReader(),p=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;p.push(value);n+=value.length;on(n)}
+  return JSON.parse(await new Blob(p).text())}
+
+function isaretle(t){if(!used.length)return esc(t);
+  const f=fold(t),ar=[];for(const a of new Set(used.filter(x=>x[0]!='@').flatMap(a=>a.split(' ')))){if(a.length<2)continue;let p=-1;while((p=f.indexOf(a,p+1))>=0)if(p==0||f[p-1]==' ')ar.push([p,p+a.length])}
+  ar.sort((a,b)=>a[0]-b[0]);let o='',c=0;for(const[a,b]of ar){if(b<=c)continue;const s=Math.max(a,c);o+=esc(t.slice(c,s))+'<mark>'+esc(t.slice(s,b))+'</mark>';c=b}
+  return o+esc(t.slice(c))}
+const yol=i=>{const y=[];for(let j=i;j>=0;j=E.rows[j][2])y.unshift(j);return y};
+const ktxt=i=>{const c=E.rows[i][0];return E.rows[i][1]==0&&c.length>4?fmt(c.slice(0,4)):fmt(c)};
+function satir(i,tam){const r=E.rows[i],ara=yol(i).filter(j=>tam?j!=i&&E.rows[j][1]>=0:j!=i&&E.rows[j][1]>0),n=(btbBy.get(r[0])||[]).length;
+  return `<button class="r" data-i="${i}" aria-current="${i==sec}"><span class="k">${fmt(r[0])}</span><span>${isaretle(r[4])}${ara.length?`<small>${isaretle(ara.map(j=>E.rows[j][4].replace(/\s*:$/,'')).join(' › '))}</small>`:''}</span><span class="et">${n?n+' BTB':''}</span></button>`}
+function grup(h,items,ek=''){const t=acik.has(h)?items.length:6;
+  return `<div class="g"><button class="gb" data-i="${h}"><span class="k">${ktxt(h)}</span><span class="kes">${isaretle(E.rows[h][4])}</span></button>${ek}${items.slice(0,t).map(i=>satir(i)).join('')}${items.length>t?`<button class="dh" data-ac="${h}">${items.length-t} kod daha göster</button>`:''}</div>`}
+const de=t=>{$('durum').textContent=t};
+const sayi=n=>n.toLocaleString('tr-TR');
+
+function fasillar(){used=[];de(`${sayi(E.leaves.length)} GTİP hazır. Yukarıya yazın ya da bir fasıl seçin.`);
+  $('son').innerHTML='<div id="fas">'+E.rows.map((r,i)=>r[1]<0&&E.kids[i].length?`<button data-f="${esc(r[0])}"><b>${esc(r[0])}</b><span class="kes">${esc(r[4])}</span></button>`:'').join('')+'</div>'}
+function kodlar(ds){used=[];
+  if(ds.length==1){const d=ds[0],k=E.under(d);
+    if(k.length){const m=new Map;for(const i of k){const h=E.head[i];m.has(h)?m.get(h).push(i):m.set(h,[i])}
+      de(d.length==12?'Kod yürürlükteki cetvelde var.':`${fmt(d)} ile başlayan ${sayi(k.length)} kod`);
+      $('son').innerHTML=[...m].slice(0,60).map(([h,a])=>grup(h,a)).join('');if(d.length==12&&sec!=k[0])ac(k[0],1);return}
+    de('');$('son').innerHTML=yok(d);return}
+  let ok=0;const h=ds.slice(0,300).map(d=>{const i=d.length==12?E.byCode.get(d):undefined;if(i!=null){ok++;return satir(i,1)}
+    const k=E.under(d);if(d.length<12&&k.length)return `<div class="g"><p><b class="k">${fmt(d)}</b> eksik: bu kodla başlayan ${k.length} GTİP var.</p>${k.slice(0,4).map(i=>satir(i,1)).join('')}</div>`;
+    return yok(d)});
+  de(`${ds.length} koddan ${ok} tanesi yürürlükteki cetvelde var.`+(ds.length>300?' İlk 300 kod gösteriliyor.':''));$('son').innerHTML=h.join('')}
+function yok(d){const x=eski.get(d);let p=d.slice(0,12);while(p.length>4&&!E.under(p).length)p=p.slice(0,-1);const k=p.length>=4?E.under(p):[];
+  return `<div class="g"><h2 style="font-size:22px"><span class="k">${esc(fmt(d))}</span></h2><p>${x?`<b>Yürürlükten kalkmış.</b> ${x[1]=='2024'?'2024 cetvelinde vardı, güncel cetvelde yok.':x[1]=='2026-07'?'11 Temmuz 2026 değişikliğiyle kaldırıldı.':esc(x[1])+' güncellemesiyle kaldırıldı.'} Eski tanımı: ${esc(x[2].split(' > ').slice(-2).join(' › '))}`:d.length>12?'GTİP en fazla 12 hanelidir.':'<b>Güncel cetvelde böyle bir kod yok.</b>'}</p>${k.length?`<p>${fmt(p)} altındaki güncel kodlar:</p>${k.slice(0,acik.has('y'+d)?999:8).map(i=>satir(i)).join('')}${k.length>8&&!acik.has('y'+d)?`<button class="dh" data-ac="y${d}">${k.length-8} kod daha göster</button>`:''}`:''}</div>`}
+function ciz(){if(!E)return;
+  $('lbtn').textContent=`Listem (${liste.length})`;document.querySelectorAll('.nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.mod==(mod=='ing'?'mevzuat':mod)));$('sek').textContent=(document.querySelector('.nav [aria-current=true]')||{textContent:''}).textContent;
+  document.querySelector('.ara').hidden=$('orn').hidden=mod=='beyan';if(mod=='beyan')return beyanSayfa();if(mod=='vergi')return vergiSayfa();if(mod=='yasak')return yasaklar();if(mod=='eski')return degisen();if(mod=='btb')return btbSayfa();if(mod=='mevzuat')return mevzuatSayfa();if(mod=='fayda')return faydaSayfa();if(mod=='ing')return ingSayfa();
+  if(mod=='liste'){used=[];de(liste.length?'Kaydettiğiniz kodlar. Yalnızca bu tarayıcıda saklanır.':'Listeniz boş. Bir kodu açıp “Listeme ekle”ye basın.');
+    $('son').innerHTML=(liste.length?'<button class="b" data-kl>Tüm kodları kopyala</button>':'')+liste.map(c=>{const i=E.byCode.get(c);return i!=null?satir(i,1):yok(c)}).join('');return}
+  const q=$('q').value.trim(),f=$('fasil').value;store.set('q',q);store.set('f',f);
+  if(!q){if(!f)return fasillar();used=[];const c=E.byCode.get(f),hs=E.heads.filter(h=>E.chap[h]==c);de(`Fasıl ${f}: ${E.rows[c][4]}`);
+    $('son').innerHTML=hs.map(h=>`<div style="border-bottom:1px solid var(--line)"><button class="gb" style="padding:12px 0" data-i="${h}"><span class="k">${ktxt(h)}</span><span>${esc(E.rows[h][4])}</span></button></div>`).join('');return}
+  const ks=E.codes(q);if(ks)return kodlar(ks);
+  const r=E.text(q,f);used=r.used;
+  const met=r.groups.length;
+  de((met?`${sayi(r.groups.reduce((a,g)=>a+g.items.length,0))} kod, ${met} pozisyon`:q.length<2?'En az 2 harf yazın.':'Sonuç yok. Daha genel bir ad, malzeme ya da İngilizcesini deneyin'+(f?' veya fasıl süzgecini kaldırın.':'.'))+r.notes.map(([a,b])=>` “${a}” yerine “${b}” arandı.`).join(''));
+  $('son').innerHTML=r.groups.slice(0,40).map(g=>grup(g.h,g.items.map(x=>x[0]),g.btb.length?`<p style="margin:0 0 4px;font-size:14px" class="et">${g.btb.length} BTB kararında geçiyor</p>`:'')).join('')+(met>40?'<p>İlk 40 pozisyon gösteriliyor. Aramayı daraltmak için bir sözcük daha ekleyin.</p>':'')}
+
+function ac(i,sessiz){if(mod=='vergi'){mod='ara';ciz()}sec=i;const r=E.rows[i],c=r[0],h=E.head[i],y=yol(i),leaf=c.length==12,d=$('det');
+  document.querySelectorAll('.r[data-i]').forEach(b=>b.setAttribute('aria-current',b.dataset.i==i));
+  const sub=[];(function f(j){sub.push(j);E.kids[j].forEach(f)})(h);
+  const en=E.en&&(E.en.get(c.slice(0,6))||E.en.get(c.slice(0,4)));
+  const bt=leaf?btbBy.get(c)||[]:(E.btb||[]).filter(b=>b.h==h);const fs=c.slice(0,2);
+  d.innerHTML=`<button class="b" id="geri">← Sonuçlara dön</button><p class="kod">${fmt(c)}</p>
+<p class="kis">${esc(y.filter(j=>E.rows[j][1]>0).slice(-3).map(j=>E.rows[j][4].replace(/\s*:$/,'')).join(' › ')||r[4])}</p>
+<div class="sat">${leaf?`<button class="b ana" data-k="${fmt(c)}">Noktalı kopyala</button><button class="b" data-k="${c}">Noktasız kopyala</button><button class="b" id="ekle"></button>`:`<button class="b" data-k="${fmt(c)}">Kopyala</button>`}</div>
+<div class="sek" role="tablist">${[['ozet','Özet'],['vergi','Vergi'],['it','İthalat'],['ih','İhracat'],['tarife','Tarife']].map(([k,a])=>`<button role="tab" id="sk-${k}" data-sk="${k}">${a}</button>`).join('')}</div>
+<div id="p-ozet" role="tabpanel"></div><div id="p-vergi" role="tabpanel"></div><div id="p-ih" role="tabpanel"></div><div id="p-it" role="tabpanel"></div><div id="p-tarife" role="tabpanel"><h3>Tanım</h3><ol class="yol">${y.map((j,n)=>`<li style="--d:${n}">${esc(E.rows[j][4])}</li>`).join('')}</ol>
+<dl class="bil">${leaf?`<div><dt>Ek birim</dt><dd>${r[3]?esc(r[3]):'Yok'}</dd></div>`:''}${en?`<div><dt>İngilizce</dt><dd lang="en">${esc(en)}</dd></div>`:''}${r[5]?`<div><dt>Değişiklik</dt><dd>${r[5]===1?'11 Temmuz 2026 tarihli 11507':esc(r[5])} sayılı Karar</dd></div>`:''}</dl>
+${bt.length?`<h3>BTB örnekleri</h3>${bt.slice(0,5).map(b=>btbh(b)).join('')}${bt.length>5?`<details><summary>${bt.length-5} karar daha</summary>${bt.slice(5).map(b=>btbh(b)).join('')}</details>`:''}<p style="font-size:14px;color:var(--mut)">BTB yalnızca hak sahibi için bağlayıcıdır; burada emsal olarak gösterilir.</p>`:''}
+<h3>${ktxt(h)} pozisyonunun tamamı</h3><div class="agac">${sub.map(j=>{const x=E.rows[j],D=`style="--d:${Math.max(0,x[1])}"`;return x[0]?`<button ${D} data-i="${j}" aria-current="${j==i}"><span>${esc(x[4])}</span><span class="k">${j==h?ktxt(h):fmt(x[0])}</span></button>`:`<p ${D}><span>${esc(x[4])}</span></p>`}).join('')}</div>
+<details class="not" id="nt"><summary>Fasıl ${fs} notları</summary><div></div></details></div>`;
+  panel(c,leaf);sekmeAc(sekme);
+  d.hidden=false;$('m').classList.add('iki');d.scrollTop=0;ekle();
+  $('geri').onclick=kapat;
+  $('nt').ontoggle=async()=>{const k=$('nt').lastElementChild;if(k.firstChild)return;k.textContent='Yükleniyor…';try{notlar??=new Map(await getir('notlar.json'))}catch{k.textContent='Notlar yüklenemedi.';return}
+    const n=notlar.get(fs);k.innerHTML=n?n.map(l=>`<p>${esc(l)}</p>`).join(''):'<p>Bu fasıl için not yok.</p>'};
+  try{history.replaceState(null,'','#gtip-'+c)}catch{}
+  if(!sessiz&&innerWidth<900)scrollTo(0,$('m').offsetTop)}
+const TUR={yasak:'Yasak',izin:'İzin',kayit:'Kayda bağlı',fon:'Fon kesintisi',denetim:'Denetim'};
+const para=x=>x.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})+' TL';
+// Kod kuralın altındaysa ya da (pozisyon açıkken) kural kodun altındaysa eşleşir
+const kurallar=(c,y)=>KURAL.filter(k=>k.y==y&&k.k.some(p=>c.startsWith(p)||(c.length<12&&p.startsWith(c)))).sort((a,b)=>b.s-a.s||Object.keys(TUR).indexOf(a.t)-Object.keys(TUR).indexOf(b.t));
+const krh=k=>`<div class="kr"><p><span class="et2 ${k.t}">${TUR[k.t]}</span><b>${esc(k.ad)}</b></p><p>${esc(k.b)}${k.n?'. '+esc(k.n):''}</p><small>${esc(k.d)}</small></div>`;
+function krl(c,y){const a=kurallar(c,y),v=a.filter(k=>k.s),o=a.filter(k=>!k.s);
+  return `<h3>Yasak, izin ve denetim</h3>${v.length?v.map(krh).join(''):'<p>Koda göre taranan listelerde bu kod yazılı değil.</p>'}${o.length?`<details${v.length?'':' open'}><summary>Olası: ürününüz bu tanıma uyuyorsa geçerli (${o.length})</summary><p class="ipucu">Bunlar konu eşleşmesidir. Ürünün gerçekten kapsamda olup olmadığını tebliğ ekinden kontrol edin.</p>${o.map(krh).join('')}</details>`:''}`}
+function belgeler(c,y){const f=+c.slice(0,2),t=f<=24,B=y=='ih'?[
+  'Ticari fatura ve gümrük beyannamesi','Çeki listesi','Taşıma belgesi (konşimento, CMR, hava yük senedi)','İhracatçı birliği üyeliği ve beyannamenin birlik onayı',
+  t?'AB’ye tarım ürünlerinde EUR.1 veya EUR-MED; işlenmiş tarım ürünlerinde A.TR gerekebilir':f==72||f==73||f==27||f==26?'AB’ye A.TR; kömür ve çelik ürünlerinde EUR.1 veya EUR-MED':'AB’ye A.TR; serbest ticaret anlaşması olan ülkelere EUR.1 veya EUR-MED','Alıcı isterse menşe şahadetnamesi',
+  ...(f<=5||f==16?['Veteriner sağlık sertifikası (alıcı ülke isterse)']:[]),...(f>=6&&f<=14||f==44?['Bitki sağlık sertifikası (alıcı ülke isterse)']:[]),...(f>=15&&f<=22?['Gıda için sağlık sertifikası (alıcı ülke isterse)']:[]),...(f==28||f==29||f==38||f==36?['Güvenlik bilgi formu (SDS), tehlikeli maddede ADR/IMDG evrakı']:[])]:[
+  'Ticari fatura ve gümrük beyannamesi','Çeki listesi','Taşıma belgesi (konşimento, CMR, hava yük senedi) ve ordino','Navlun faturası ve varsa sigorta poliçesi',
+  'İndirimli vergi için A.TR, EUR.1, EUR-MED veya menşe beyanı; gerektiğinde menşe şahadetnamesi','Peşin ödemede banka transfer belgesi (KKDF için)',
+  ...(f<=5||f==16?['Veteriner sağlık sertifikası']:[]),...(f>=6&&f<=14||f==44?['Bitki sağlık sertifikası']:[]),...(f==28||f==29||f==38||f==36?['Güvenlik bilgi formu (SDS)']:[]),'Kullanılmış veya yenileştirilmiş eşyada ithal izni (İthalat 2026/9)'];
+  return `<h3>Genel olarak istenen belgeler</h3><ul class="bel">${B.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
+const al=(id,ad,v='',x='')=>`<label for="${id}">${ad}<input id="${id}" inputmode="decimal" autocomplete="off" value="${esc(v)}" ${x}></label>`;
+const secim=(id,ad,o,v)=>`<label for="${id}">${ad}<select id="${id}">${o.map(([k,a])=>`<option value="${k}"${k==v?' selected':''}>${a}</option>`).join('')}</select></label>`;
+const DV=[['USD','USD'],['EUR','EUR'],['GBP','GBP'],['TL','TL']];
+function panel(c,leaf){const h=store.get('hesap',{}),o=oranAl(c),fk=leaf&&fonKural(c);
+  const ub=ulkeBilgi(c,ulke),uh=y=>ub?`<div class="kr"><p><span class="et2 ${ub.g=='dur'?'yasak':''}">${esc(ulke)}</span><b>${esc(UGRUP[ub.g].ad)}</b></p><p>${esc(ub[y])}</p></div>`:'<p class="ipucu">Ülkeye göre belge bilgisi için yukarıdan ülke seçin.</p>';
+  $('p-ih').innerHTML=uh('ih')+krl(c,'ih')+belgeler(c,'ih')+'<p><button class="b" data-sk="vergi">Kesinti hesapla</button></p>';
+  $('p-it').innerHTML=uh('it')+krl(c,'it')+belgeler(c,'it')+'<p><button class="b ana" data-sk="vergi">Vergi hesapla</button></p>';
+  $('p-vergi').innerHTML=`<h3>İthalat vergisi hesaplama</h3>${!leaf?'<p>Hesap için 12 haneli bir kod seçin.</p>':`${oranNot(c)}<p class="ipucu">Resmî listeler: <a target="_blank" rel="noopener" href="https://ticaret.gov.tr/ithalat/ithalat-mevzuati/ithalat-rejimi-karari-igv-karari-ve-ithalat-tebligleri/1-ithalat-rejimi-kararikarar-sayisi3350karar-metni-ve-tablolar-konsolide-edilmis-olup-gunceldir">Gümrük vergisi listesi</a> ve <a target="_blank" rel="noopener" href="https://ticaret.gov.tr/ithalat/ithalat-mevzuati/ithalat-rejimi-karari-igv-karari-ve-ithalat-tebligleri/2-ithalatta-ilave-gumruk-vergisi-uygulanmasina-iliskin-karar-karar-sayisi-3351-karar-metni-ve-tablolar-konsolide-edilmis-olup-gunceldir">ilave vergi listesi</a>. Yazdığınız oran bu kod ve seçili ülke için hatırlanır.</p>
+<div class="alan" id="ih">${secim('i-kd','Para birimi',DV,h.kd||'USD')}${al('i-kur','Kur (TL)',h.kur||'')}${al('i-mal','Mal bedeli')}${al('i-nav','Navlun')}${al('i-sig','Sigorta')}${al('i-gider','Yurt içi gider (TL)')}
+${al('i-gv','Gümrük vergisi %',o.gv||'')}${al('i-igv','İlave gümrük vergisi %',o.igv||igvOto(c)||'')}${al('i-emy','Ek mali yükümlülük %',o.emy||'')}${al('i-dmp','Damping %',o.dmp||'')}${al('i-otv','ÖTV %',o.otv||'')}${secim('i-kdv','KDV',[['20','%20 (genel)'],['10','%10 (II sayılı liste)'],['1','%1 (I sayılı liste)'],['0','İstisna']],o.kdv||'20')}
+${secim('i-ode','Ödeme şekli',[['p','Peşin'],['v','Vadeli, mal mukabili, kabul kredili']],h.ode||'p')}${al('i-vade','Vadeli tutar (boşsa mal bedeli)')}${al('i-damga','Damga vergisi (TL)',h.damga||'1.605,80')}</div><p><button class="b" id="k-al"${KUR?'':' hidden'}>${KUR?esc(KUR.t):''} Merkez Bankası satış kurunu yaz</button></p><div class="son" id="i-son"></div>`}`+`<h3>İhracat vergi ve kesintileri</h3><p>İhracat teslimi KDV’den istisnadır (3065 sayılı Kanun md. 11).</p>${!leaf?'<p>Hesap için 12 haneli bir kod seçin.</p>':fk?`<p>Bu kodda ihracatta fon kesintisi var: <b>${fk.oran?'FOB bedelin %'+fk.oran+'’si':fk.cent+' cent/kg'}</b>.</p><div class="alan" id="fh">${fk.oran?al('e-fob','FOB bedel (USD)'):al('e-kg','Net ağırlık (kg)')}${al('e-kur','USD kuru (TL)',h.kd!='EUR'&&h.kd!='GBP'&&h.kd!='TL'?h.kur||'':'')}${fk.ind?secim('e-ind','İndirim',[['','Yok'],['1','1 kg’a kadar ambalaj veya Amerika, Okyanusya, Uzak Doğu']],''):''}</div><div class="son" id="e-son"></div><p class="ipucu">FOB 1.000 doları geçmeyen bedelsiz numunede kesinti yapılmaz.</p>`:'<p>Taranan kararda bu kod için ihracat fon kesintisi yok.</p>'}<p class="ipucu">Alıcı ülkede ödenecek gümrük vergisi bu hesaba dahil değildir.</p>`;
+  const oku=(ids)=>{let k=0;const v={};for(const i of ids){const e=$(i);if(!e)continue;const x=sayiOku(e.value),y=Number.isNaN(x);e.setAttribute('aria-invalid',y);if(y)k=1;v[i.slice(2)]=y?null:x}return[v,k]};
+  const sat=(a,x)=>`<div><span>${a}</span><span>${para(x)}</span></div>`;
+  if(leaf){const it=()=>{const kd=$('i-kd').value,ke=$('i-kur');ke.disabled=kd=='TL';
+      const[g,k]=oku(['i-kur','i-mal','i-nav','i-sig','i-gider','i-gv','i-igv','i-emy','i-dmp','i-otv','i-vade','i-damga']);g.kdv=+$('i-kdv').value;g.vadeli=$('i-ode').value=='v';if(kd=='TL')g.kur=1;
+      const O=store.get('oran',{});const K=oranK(c);O[K]={kdv:$('i-kdv').value};for(const x of['gv','igv','emy','dmp','otv'])O[K][x]=$('i-'+x).value;store.set('oran',O);store.set('hesap',{kd,kur:ke.value,ode:$('i-ode').value,damga:$('i-damga').value});
+      const S=$('i-son');if(k){S.innerHTML='<p class="uy" style="margin:0">Kırmızı çerçeveli alandaki sayıyı düzeltin. Örnek: 1.234,56</p>';return}
+      if(!g.mal||!g.kur){S.innerHTML='<p style="margin:0">Mal bedelini ve kuru girin, sonuç burada görünür.</p>';return}
+      const r=ithalatHesap(g),eks=[g.gv==null?'gümrük vergisi':'',g.igv==null?'ilave gümrük vergisi':''].filter(Boolean);
+      S.innerHTML=sat('Gümrük kıymeti (CIF)',r.cif)+[['Gümrük vergisi','gv'],['İlave gümrük vergisi','igv'],['Ek mali yükümlülük','emy'],['Damping','dmp'],['KKDF (%6)','kkdf'],['Damga vergisi','damga'],['Yurt içi gider','gider'],['ÖTV','otv']].filter(x=>r[x[1]]||(x[1]=='gv'&&g.gv!=null)).map(x=>sat(x[0],r[x[1]])).join('')+sat('KDV matrahı',r.matrah)+sat('KDV (%'+g.kdv+')',r.kdv)+`<div class="top2"><span>${eks.length?'Vergiler (eksik)':'Toplam vergi'}</span><span>${para(r.vergi)}</span></div>`+sat('Vergiler dahil maliyet',r.toplam)+sat('KDV hariç maliyet',r.kdvsiz)+(eks.length?`<p class="uy">${eks.join(' ve ')} oranı girilmedi, sonuç eksik. Oran sıfırsa 0 yazın.</p>`:'')+'<p>Tahminî hesaptır. Yüzdeyle değil kg veya adet başına alınan damping, ÖTV ve gözetim kıymeti ayrıca hesaplanmalıdır.</p>'};
+    $('ih').oninput=it;it();
+    if(fk){const f=()=>{const[g,k]=oku(['e-kg','e-fob','e-kur']);g.ind=$('e-ind')?.value;const S=$('e-son');S.innerHTML=k?'<p class="uy" style="margin:0">Sayıyı düzeltin. Örnek: 1.234,56</p>':!g.kur||!(g.kg||g.fob)?'<p style="margin:0">Miktarı ve kuru girin, sonuç burada görünür.</p>':`<div class="top2" style="border:0;margin:0;padding:0"><span>Fon kesintisi</span><span>${para(fonHesap(c,g))}</span></div>`};$('fh').oninput=f;f()}}}
+// İGV: 3351 sayılı Karar EK-1 "Diğer Ülkeler" sütunu, 2026 (Temmuz değişikliği dahil)
+let IGV=new Map;const KESIN=new Set(['Çin','ABD','Japonya','Kanada','Avustralya','Yeni Zelanda','Tayvan','Hong Kong']),yil26=()=>new Date().getFullYear()<=2026;
+const igvOto=c=>KESIN.has(ulke)&&yil26()&&IGV.has(c)?String(IGV.get(c)).replace('.',','):null;
+function oranNot(c){if(!c)return'<p class="ipucu">Bir kod seçerseniz ilave gümrük vergisi bilgisi ve kodun oran bağlantısı da gelir.</p>';const v=IGV.get(c),g=UL.get(ulke),y=v==null?null:'%'+String(v).replace('.',',');
+  return `<div class="kr"><p><b>Gümrük vergisi:</b> <a target="_blank" rel="noopener" href="https://ornekfirma.com.tr/araclar/gtip/${c}">bu kodun ülkelere göre oranını görün</a> (resmî olmayan site), sonra aşağıya yazın.</p><p><b>İlave gümrük vergisi:</b> ${y?`“Diğer Ülkeler” oranı ${y}${yil26()?'':' (2026 oranı, 2027 listesinden doğrulayın)'}. ${g=='ab'||g=='sta'?'Tercihli menşe ispat edilirse alınmaz; edilemezse bu oran uygulanabilir.':KESIN.has(ulke)&&yil26()?'Aşağıya otomatik yazıldı, beyandan önce resmî listeden doğrulayın.':'Gelişmekte olan ülkelerde (GTS) oran farklı olabilir.'}`:'Elimizdeki tabloda bu kod için oran yok. Resmî listeden kontrol edin; listede de yoksa 0 yazın.'}</p></div>`}
+function vergiSayfa(){used=[];$('det').innerHTML='';de('Tutarları ve oranları yazın. Oran bilgisini koda göre getirmek için yukarıdaki kutuya ürün adı veya GTİP yazıp kodu seçin.');
+  $('son').innerHTML='<div id="p-ih" hidden></div><div id="p-it" hidden></div><div id="p-vergi" style="max-width:760px"></div>';panel('',true)}
+const oranK=c=>c+(ulke?'|'+ulke:'');
+const oranAl=c=>store.get('oran',{})[oranK(c)]||{};
+function ozet(){const r=E.rows[sec],c=r[0],leaf=c.length==12,o=oranAl(c),ub=ulkeBilgi(c,ulke),fk=leaf&&fonKural(c);
+  const say=(y,t)=>{const a=kurallar(c,y).filter(k=>t.includes(k.t)),v=a.filter(k=>k.s),z=a.length-v.length;
+    return v.length?[v.map(k=>k.ad).join('; ')+(z?` (+${z} olası)`:''),1]:z?[`Kesin kayıt yok, ${z} olası madde`,0]:['Taranan listelerde kayıt yok',0]};
+  const ig=!o.igv&&igvOto(c),s=(a,b,k,u)=>`<tr><th scope="row">${a}</th><td${u?' class="uy"':''}>${b}</td><td>${k?`<button class="dh" data-sk="${k}">${u==2?'Gir':'Aç'}</button>`:''}</td></tr>`;
+  const kr=(a,y,t)=>{const[b,v]=say(y,t);return s(a,esc(b),y,v)};
+  const or=(a,k)=>o[k]?s(a,'%'+esc(o[k]),'vergi'):k=='igv'&&ig?s(a,'%'+ig+' (2026 listesi)','vergi'):s(a,'Oran girilmedi','vergi',2);
+  $('p-ozet').innerHTML=`<p class="ipucu">${ub?`Karşı ülke: <b>${esc(ulke)}</b>, ${esc(UGRUP[ub.g].ad)}`:'Karşı ülke seçilmedi. Yukarıdaki listeden seçerseniz belge ve vergi satırları ona göre gelir.'}</p>${ub&&ub.g=='dur'?`<p class="uy">${esc(ub.it)}</p>`:''}
+<h3>İthalat</h3><table class="oz">${leaf?or('Gümrük vergisi','gv')+or('İlave gümrük vergisi','igv')+(o.emy?or('Ek mali yükümlülük','emy'):'')+(o.dmp?or('Damping','dmp'):'')+(o.otv?or('ÖTV','otv'):'')+s('KDV','%'+esc(o.kdv||'20')+(!o.kdv||o.kdv=='20'?' (genel oran, indirimli listeleri kontrol edin)':''),'vergi')+s('KKDF','Peşinde yok, vadeli ödemede %6'):''}${kr('Yasak ve izin','it',['yasak','izin'])}${kr('Ürün denetimi','it',['denetim'])}${ub&&ub.g!='dur'?s('Menşe ve belge',esc(ub.it)):''}</table>
+<h3>İhracat</h3><table class="oz">${kr('Yasak ve ön izin','ih',['yasak','izin'])}${kr('Kayda bağlı','ih',['kayit'])}${kr('Ürün denetimi','ih',['denetim'])}${leaf?s('Fon kesintisi',fk?(fk.oran?'FOB bedelin %'+fk.oran+'’si':fk.cent+' cent/kg'):'Yok',fk?'vergi':'',fk?1:0):''}${s('KDV','İstisna (md. 11)')}${ub&&ub.g!='dur'?s('Menşe ve belge',esc(ub.ih)):''}</table>`}
+const SUZ=new Set(['eski','btb','mevzuat','fayda','ing']);
+const bag=([ad,ac,u])=>`<div class="mv">${u[0]=='#'?`<button class="dh" data-git="${u.slice(1)}">${esc(ad)}</button>`:`<a target="_blank" rel="noopener" href="${esc(u)}">${esc(ad)}</a>`}${ac?`<span>${esc(ac)}</span>`:''}</div>`;
+const grupla=(L,q,tum)=>L.map(([b,m],i)=>{const v=!q?m:m.filter(x=>(' '+fold(b+' '+x[0]+' '+x[1])).includes(' '+q));return v.length?`<details class="mg"${q||tum?' open':''}><summary>${esc(b)} <span class="ipucu">${v.length}</span></summary>${v.map(bag).join('')}</details>`:''}).join('');
+function mevzuatSayfa(){used=[];const q=fold($('q').value).trim(),h=grupla(MEVZUAT,q);de(disVeri?'Başlığa dokunun. Metinler uygulamanın içinde açılır. Üstteki kutuyla başlıklarda arayabilirsiniz.':'Başlığa dokunun. Metinler resmî sitede açılır. Üstteki kutuyla başlıklarda arayabilirsiniz.');setTimeout(()=>window.belgeOzet&&belgeOzet());
+  $('son').innerHTML='<div id="m-ozet"></div>'+(h||'<p>Bu aramaya uyan başlık yok.</p>')+'<p class="ipucu">Bağlantılar 30 Aralık 2026’da derlendi. Yılbaşında yenilenen karar ve tebliğleri ilgili sayfadan kontrol edin.</p>'}
+// ---- Beyanname sorgulama: sonuç Bakanlığın sayfasından gelir, güvenlik kodunu kullanıcı yazar. Numaralar yalnızca cihazda durur.
+const BEYAN='https://uygulama.gtb.gov.tr/BeyannameSorgulama/';let beyan=store.get('beyan',[]);
+const beyanBul=t=>{const b=t.toLocaleUpperCase('en').replace(/İ/g,'I'),L=[...new Set((b.match(/[A-Z0-9]+/g)||[]).filter(x=>/^\d{8}[A-Z]{2,4}\d{6,10}$/.test(x)))],tek=b.trim().replace(/\s+/g,'');return L.length?L:/^[A-Z0-9]{10,30}$/.test(tek)&&/\d{6}/.test(tek)?[tek]:[]};
+const beyanTur=n=>({IM:'İthalat',EX:'İhracat'})[n.slice(8,10)]||'';
+const beyanDoldur=n=>`(function(n){var son=Date.now()+8000;function ad(e){var l=e.id&&document.querySelector('label[for="'+CSS.escape(e.id)+'"]');return[e.id,e.name,e.placeholder,l?l.textContent:''].join(' ')}function d(){var k=[].slice.call(document.querySelectorAll('input')).filter(function(e){return/^(text|search|tel|)$/.test((e.getAttribute('type')||'').toLowerCase())&&!e.disabled&&!e.readOnly&&!/captcha|g[uü]venlik|kod\\b|code/i.test(ad(e))}),h=k.filter(function(e){return/beyan|tescil|etgb/i.test(ad(e))});if(!h.length)h=k.filter(function(e){return e.offsetParent!==null}).slice(0,1);h.forEach(function(e){if(e.value||e.getAttribute('data-gtip'))return;Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,n);e.setAttribute('data-gtip','1');['input','change'].forEach(function(t){e.dispatchEvent(new Event(t,{bubbles:true}))})});if(Date.now()<son)setTimeout(d,500)}d()})(${JSON.stringify(n)})`;
+function beyanSorgu(n){const x=beyan.find(b=>b.n==n);if(x){x.g=gunYaz(new Date);store.set('beyan',beyan);beyanListe()}if(window.beyanYerel)return window.beyanYerel(n);beyanResmi(n)}
+window.beyanSonuc=(n,s)=>{const x=beyan.find(b=>b.n==n);if(x){x.s=s;store.set('beyan',beyan);beyanListe()}};
+function beyanResmi(n){navigator.clipboard&&navigator.clipboard.writeText(n).catch(()=>{});window.Telefon&&Telefon.sorgu?Telefon.sorgu(beyanDoldur(n)):window.open(BEYAN,'_blank','noopener')}
+window.beyanResmi=beyanResmi;
+function beyanSayfa(){used=[];window.beyanBirak&&beyanBirak();de('Beyanname numarasını yazın ya da içinde numara geçen metni (örneğin bir e-postayı) yapıştırın.');
+  $('son').innerHTML='<textarea id="by-m" aria-label="Beyanname numarası veya metin" placeholder="Beyanname numarası veya metin" autocapitalize="characters" autocomplete="off" spellcheck="false"></textarea><div class="sat" style="margin-top:10px"><button class="b ana" id="by-s">Sorgula</button><button class="b" id="by-e">Listeye ekle</button></div><p id="by-d" role="status"></p><div id="by-p"></div><p class="ipucu">'+(window.beyanYerel?'Güvenlik kodu Bakanlıktan gelir, siz yazarsınız, sonuç burada görünür. Numaralar ve son durum yalnızca bu cihazda saklanır.':window.Telefon&&Telefon.sorgu?'Bakanlığın sayfası uygulamanın içinde açılır, numara kutuya yazılır. Güvenlik kodunu siz yazarsınız. Numara kutuya gelmezse yapıştırın, panoya da kopyalanır.':'Numara kopyalanır ve Bakanlığın sayfası açılır. Numarayı kutuya yapıştırıp güvenlik kodunu yazın.')+' Sonuçlar bilgi amaçlıdır, resmî işlemde kullanılamaz.</p><div id="by-l"></div>';
+  const M=t=>$('by-d').textContent=t,al=()=>{const L=beyanBul($('by-m').value);if(!L.length){M($('by-m').value.trim()?'Beyanname numarası bulunamadı. Numarayı kontrol edin.':'Önce bir numara yazın.');return null}const y=L.filter(n=>!beyan.some(b=>b.n==n));beyan=[...y.map(n=>({n,a:'',g:''})),...beyan].slice(0,300);store.set('beyan',beyan);beyanListe();$('by-m').value='';return[L,y]};
+  $('by-s').onclick=()=>{const r=al();if(!r)return;if(r[0].length==1){M('');beyanSorgu(r[0][0])}else M(`${r[0].length} numara bulundu ve listeye eklendi. Sorgulamak istediğinize basın.`)};
+  $('by-e').onclick=()=>{const r=al();if(r)M(r[1].length?`${r[1].length} numara eklendi.`:'Bu numaralar zaten listede.')};
+  $('by-l').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.closest('.by'),n=k&&k.dataset.n;if(b.dataset.bs!=null)beyanSorgu(n);else if(b.dataset.bk!=null)kopya(b,n);else if(b.dataset.bx!=null){beyan=beyan.filter(x=>x.n!=n);store.set('beyan',beyan);beyanListe()}};
+  $('by-l').oninput=e=>{const x=beyan.find(b=>b.n==e.target.closest('.by').dataset.n);if(x){x.a=e.target.value;store.set('beyan',beyan)}};beyanListe()}
+function beyanListe(){const e=$('by-l');if(!e)return;e.innerHTML=beyan.length?`<h3 class="fb">Numaralarım (${beyan.length})</h3>`+beyan.map(b=>`<div class="by" data-n="${esc(b.n)}"><span class="k">${esc(b.n)}</span><small>${[beyanTur(b.n),b.g?`Son sorgu: ${b.g.slice(6)}.${b.g.slice(4,6)}.${b.g.slice(0,4)}`:'Henüz sorgulanmadı'].filter(Boolean).join(' · ')}${b.s?`<br><b style="color:var(--ink)">${esc(b.s)}</b>`:''}</small><input value="${esc(b.a||'')}" maxlength="120" placeholder="Not (firma, dosya no…)" aria-label="${esc(b.n)} için not"><div class="sat"><button class="b ana" data-bs>Sorgula</button><button class="b" data-bk>Kopyala</button><button class="b" data-bx>Sil</button></div></div>`).join(''):''}
+function ingSayfa(){used=[];if(!E.en){de('İngilizce tanımlar yükleniyor…');$('son').innerHTML='';return}
+  const q=fold($('q').value).trim().split(/\s+/).filter(Boolean),d=$('q').value.replace(/\D/g,''),kod=/^[\d.\s]+$/.test($('q').value.trim())&&d,f=$('fasil').value,L=[...E.en].filter(([c,t])=>(!f||c.startsWith(f))&&(!q.length||(kod?c.startsWith(d.slice(0,6)):q.every(w=>(' '+fold(t)).includes(' '+w))))),n=acik.has('b')?600:80;
+  de(`${sayi(L.length)} İngilizce tanım (HS 2022, 4 ve 6 hane). İngilizce yazarak veya fasıl seçerek süzün.`);
+  $('son').innerHTML=L.slice(0,n).map(([c,t])=>`<div class="mv en"><button class="dh k" data-kod="${c}">${fmt(c)}</button><span lang="en">${esc(t)}</span></div>`).join('')+(L.length>n?'<button class="dh" data-ac="b">Daha fazla göster</button>':'')}
+// Kur ve Resmî Gazete: yalnızca telefon ve bilgisayar uygulamasında içeride gösterilir
+let KUR=store.get('kur',null),kurDur='',RG=null,rgGun='',rgDur='',rgSuz=false;
+const disVeri=!!(window.Telefon&&Telefon.getir),bekle={};let bno=0;window.veriGeldi=(i,t)=>{const f=bekle[i];delete bekle[i];f&&f(t)};
+const disari=(n,a)=>new Promise((ok,no)=>{const i='v'+ ++bno;bekle[i]=t=>t&&t.slice(0,5)!='HATA:'?ok(t):no(Error('sayfaya ulaşılamadı'+(t?' ('+t.slice(5)+')':'')));setTimeout(()=>{if(bekle[i]){delete bekle[i];no(Error('yanıt gelmedi'))}},45000);Telefon.getir(i,n,a)});
+const gunYaz=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('');
+async function kurAl(){if(!disVeri)return;try{const x=new DOMParser().parseFromString((await disari('kur','')).trim(),'text/xml'),k=[...x.querySelectorAll('Currency')].map(c=>{const g=n=>c.querySelector(n)?.textContent.trim()||'';return[c.getAttribute('CurrencyCode')||c.getAttribute('Kod'),+g('Unit')||1,g('Isim'),+g('ForexBuying'),+g('ForexSelling')]}).filter(c=>c[0]&&c[4]>0),t=x.documentElement.getAttribute('Tarih');
+    if(k.length<5||!t)throw Error('beklenen veri gelmedi');KUR={t,k,g:gunYaz(new Date)};store.set('kur',KUR);kurDur=''}catch(e){kurDur='Kurlar alınamadı: '+e.message+'.';await yedekKur()}
+  kurAn=Date.now();ustKur();if(mod=='fayda')ciz();const b=$('k-al');if(b&&KUR)b.hidden=false}
+// Başlıktaki küçük kur satırı: Merkez Bankası döviz satış. Bülten 7 günden eskiyse gösterilmez.
+// Merkez Bankasına ulaşılamazsa yaklaşık kur (≈) gösterilir; vergi hesabında kullanılmaz.
+let kurAn=0,YK=null;async function yedekKur(){for(const[u,f,ad]of[['https://api.frankfurter.dev/v1/latest?base=EUR&symbols=TRY,USD',j=>[j.rates.TRY/j.rates.USD,j.rates.TRY],'Avrupa Merkez Bankası'],['https://open.er-api.com/v6/latest/USD',j=>[j.rates.TRY,j.rates.TRY/j.rates.EUR],'open.er-api.com']])
+  try{const r=await fetch(u,{signal:AbortSignal.timeout?AbortSignal.timeout(12000):undefined});if(!r.ok)continue;const a=f(await r.json());if(a.every(v=>v>1&&v<1e5)){YK={a,ad};return}}catch{}}
+function ustKur(){const e=$('ukur');e.hidden=!disVeri&&!window.GTWEB;if(e.hidden)return;const m=/^(\d\d)\.(\d\d)\.(\d{4})$/.exec(KUR?.t||''),t=m&&Date.now()-new Date(+m[3],m[2]-1,+m[1])<8*864e5,a=t?['USD','EUR'].map(k=>kurBul(k)):YK?YK.a:null;
+  if(!a||!a[0]||!a[1]){e.innerHTML=kurDur||kurAn?'<span>Kur</span><span>alınamadı</span>':'<span>Kur…</span>';e.title=kurDur||'Kurlar alınıyor';e.setAttribute('aria-label',e.title);return}
+  const y=t?'':'≈',f=v=>v.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2});e.innerHTML=`<span>${y}$ ${f(a[0])}</span><span>${y}€ ${f(a[1])}</span>`;e.title=t?`Merkez Bankası döviz satış, ${KUR.t}`:`Yaklaşık kur, kaynak: ${YK.ad}`;e.setAttribute('aria-label',`Dolar ${f(a[0])}, euro ${f(a[1])} lira. ${e.title}. Tüm kurları aç`)}
+$('ukur').onclick=()=>{if(kurDur)kurAl();document.querySelector('[data-mod=fayda]').click()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&disVeri&&Date.now()-kurAn>18e5)kurAl()});if(disVeri)setInterval(()=>{if(!document.hidden)kurAl()},36e5);
+const kurBul=kd=>{const k=KUR&&KUR.k.find(x=>x[0]==kd);return k?k[4]/k[1]:null};
+async function rgAl(g){rgGun=g;RG=null;rgDur='Yükleniyor…';if(mod=='fayda')ciz();try{const d=new DOMParser().parseFromString(await disari('rg',g),'text/html'),kok=`https://www.resmigazete.gov.tr/eskiler/${g.slice(0,4)}/${g.slice(4,6)}/`,v=new Set;
+    const L=[...d.querySelectorAll('a[href]')].map(a=>[a.textContent.replace(/\s+/g,' ').replace(/^[\s–—-]+/,'').trim(),a.getAttribute('href').trim()]).filter(([t,h])=>/(^|\/)\d{8}(M\d+)?-\d+(-\d+)?\.(htm|html|pdf)$/i.test(h)&&t.length>3).map(([t,h])=>[t,kok+h.split('/').pop()]).filter(x=>!v.has(x[1])&&v.add(x[1]));
+    if(rgGun!=g)return;if(!L.length)throw Error('bu tarihte içerik bulunamadı');RG=L;rgDur=''}catch(e){if(rgGun!=g)return;rgDur=e.message+'. Resmî sayfadan bakabilirsiniz.'}
+  if(mod=='fayda')ciz()}
+const RGK=/gumruk|ithalat|ihracat|tarife|gtip|damping|gozetim|haksiz rekabet|urun guvenligi|serbest bolge|kambiyo|turk parasi|katma deger|ozel tuketim|dis ticaret|kontenjan|yatirim/;
+function faydaSayfa(){used=[];const q=fold($('q').value).trim();de('Günlük kurlar, Resmî Gazete ve faydalı adresler.');
+  const b=gunYaz(new Date),g=rgGun||b,ad=`${g.slice(6)}.${g.slice(4,6)}.${g.slice(0,4)}`,ru=`https://www.resmigazete.gov.tr/eskiler/${g.slice(0,4)}/${g.slice(4,6)}/${g}.htm`,L=RG&&(rgSuz?RG.filter(x=>RGK.test(fold(x[0]))):RG);
+  if(disVeri&&!q){if((!KUR||KUR.g!=b)&&!kurDur){kurDur='Kurlar alınıyor…';kurAl()}if(!rgGun)rgAl(b)}
+  $('son').innerHTML=(q?'':`<h3 class="fb">Günlük döviz kurları</h3>${KUR?`<p class="ipucu">Merkez Bankası, ${esc(KUR.t)} tarihli bülten. ${esc(kurDur)}</p><table class="oz kt"><tr><th>Döviz</th><th>Alış</th><th>Satış</th></tr>${KUR.k.slice(0,acik.has('b')?99:8).map(k=>`<tr><td><b>${esc(k[0])}</b> ${k[1]>1?k[1]+' birim ':''}<small>${esc(k[2])}</small></td>${[k[3],k[4]].map(v=>`<td>${v?v.toLocaleString('tr-TR',{minimumFractionDigits:4}):'-'}</td>`).join('')}</tr>`).join('')}</table>${KUR.k.length>8&&!acik.has('b')?'<button class="dh" data-ac="b">Tüm dövizler</button>':''}`:`<p>${disVeri?esc(kurDur):'Kurlar telefon ve bilgisayar uygulamasında burada görünür.'} <a target="_blank" rel="noopener" href="https://www.tcmb.gov.tr/kurlar/today.xml">Merkez Bankası kurlarını aç</a></p>`}
+<h3 class="fb">Resmî Gazete, ${ad}</h3><div class="suz"><button class="b" data-rg="-1">Önceki gün</button><button class="b" data-rg="1"${g>=b?' disabled':''}>Sonraki gün</button>${RG?`<button class="b" data-rgs aria-pressed="${rgSuz}">Yalnız dış ticaret</button>`:''}</div>${L?(L.length?L.map(([t,u])=>`<div class="mv"><a target="_blank" rel="noopener" href="${esc(u)}">${esc(t)}</a></div>`).join(''):'<p>Bu sayıda dış ticaretle ilgili başlık bulunamadı.</p>'):`<p>${disVeri?esc(rgDur):'İçindekiler listesi telefon ve bilgisayar uygulamasında burada görünür.'}</p>`}<p><a target="_blank" rel="noopener" href="${ru}">Bu sayıyı resmî sitede aç</a></p>`)+grupla(FAYDALI,q,true)}
+const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+let btbYil='';
+const btbKur=a=>{E.setBtb(a);btbBy.clear();E.btb.forEach((b,i)=>{b.t=a[i][3];b.y=a[i][4];btbBy.has(b.c)?btbBy.get(b.c).push(b):btbBy.set(b.c,[b])})};
+window.btbYenile=a=>{btbKur(a);if(mod=='btb')ciz()};
+function btbSayfa(){used=[];if(!E.btb){de('BTB kararları yükleniyor…');$('son').innerHTML='';return}
+  const h=$('q').value.trim(),q=fold(h).trim().split(/\s+/).filter(Boolean),d=h.replace(/[\s.]/g,''),kod=/^\d{2,12}$/.test(d),f=$('fasil').value,yl=[...new Set(E.btb.map(b=>b.d.slice(0,4)))].sort().reverse(),son=E.btb.reduce((a,b)=>b.d>a?b.d:a,'');
+  const L=E.btb.filter(b=>(!f||b.c.slice(0,2)==f)&&(!btbYil||b.d.slice(0,4)==btbYil)&&(!h||(kod?b.c.startsWith(d):b.no.toUpperCase().includes(d.toUpperCase())||q.every(w=>b.f.includes(' '+w))))).sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0),n=acik.has('b')?400:40,yn=E.btb.filter(b=>b.y).length;
+  used=kod?[]:q;de(`${sayi(L.length)} BTB kararı, en yeniler üstte. Eldeki son karar: ${tarih(son)}.${yn?` Son güncellemede ${yn} yeni karar geldi.`:''}`);let ay='';
+  $('son').innerHTML='<div class="suz">'+['',...yl].map(y=>`<button class="b" data-by="${y}" aria-pressed="${y==btbYil}">${y||'Tüm yıllar'}</button>`).join('')+'</div><p class="ipucu">Üstteki kutuya ürün adı, GTİP veya BTB numarası yazarak süzün. Daha yeni kararlar için <a target="_blank" rel="noopener" href="https://uygulama.gtb.gov.tr/BTBBasvuru/Btbler">resmî BTB sayfasına</a> bakın. BTB yalnızca hak sahibi için bağlayıcıdır. Sonu “…” ile biten tanımlar kısaltılmıştır.</p>'+(window.btbDenetle?'<p><button class="b ana" id="b-gun">Yeni kararları getir</button> <span class="ipucu" id="b-dur">'+esc(window.btbDurum||'')+'</span></p>':'')+(L.length?'':'<p>Bu aramaya uyan karar yok.</p>')+L.slice(0,n).map(b=>{const m=b.d.slice(0,7),bs=m!=ay?`<h3 style="font-size:20px;margin:22px 0 4px">${AY[+m.slice(5)-1]||''} ${esc(m.slice(0,4))}</h3>`:'';ay=m;
+    return bs+`<div class="kr"><p>${b.y?'<span class="et2 fon">Yeni</span>':''}<button class="dh k" data-kod="${b.c}">${fmt(b.c)}</button>${b.cur?'':' <span class="et">güncel cetvelde yok</span>'}</p><p>${isaretle(b.t)}</p><small>${esc(b.no)}, ${esc(tarih(b.d))}${b.i>=0?', '+esc(E.rows[b.i][4].slice(0,90)):''}</small></div>`}).join('')+(L.length>n?`<button class="dh" data-ac="b">Daha fazla göster</button>`:'')}
+function degisen(){used=[];const q=fold($('q').value).trim(),d=$('q').value.replace(/\D/g,''),kod=/^[\d.\s]+$/.test($('q').value.trim())&&d,L=[...eski.values()].filter(x=>!q||(kod?x[0].startsWith(d):(' '+fold(x[2])).includes(' '+q))),n=acik.has('e')?L.length:40;
+  de(`2024 cetvelinden bu yana kaldırılan ${eski.size} kod${q?`; aramaya uyan ${L.length}`:''}. Üstteki kutuyla süzebilirsiniz.`);
+  $('son').innerHTML=L.slice(0,n).map(x=>{let p=x[0];while(p.length>4&&!E.under(p).length)p=p.slice(0,-1);const k=p.length>4?E.under(p):[];
+    return `<div class="kr"><p><b class="k">${fmt(x[0])}</b> <span class="et2">${x[1]=='2024'?'2025 veya 2026 cetveliyle kalktı':x[1]=='2026-07'?'11 Temmuz 2026’da kalktı':esc(x[1])+' güncellemesiyle kalktı'}</span></p><p>${esc(x[2].split(' > ').slice(-2).join(' › '))}</p>${k.length?`<div class="kls"><small class="ipucu">Aynı bölümdeki güncel kodlar:</small>${k.slice(0,8).map(i=>`<button data-kod="${E.rows[i][0]}">${fmt(E.rows[i][0])}</button>`).join('')}${k.length>8?`<button data-kod="${p}">${k.length} kodun tamamı</button>`:''}</div>`:''}</div>`}).join('')+(L.length>n?`<button class="dh" data-ac="e">${L.length-n} kod daha göster</button>`:'')}
+function sekmeAc(k){sekme=k;store.set('sekme2',k);if(k=='ozet')ozet();for(const x of['ozet','vergi','tarife','ih','it']){$('p-'+x).hidden=x!=k;$('sk-'+x).setAttribute('aria-selected',x==k)}}
+function yasaklar(){used=[];const S={yasak:['İhracı yasak',k=>k.y=='ih'&&k.t=='yasak'],izin:['İhracı ön izinli',k=>k.y=='ih'&&k.t=='izin'],kayit:['İhracı kayda bağlı',k=>k.y=='ih'&&(k.t=='kayit'||k.t=='fon')],itizin:['İthalatı izinli',k=>k.y=='it'&&k.t=='izin'],itdenetim:['İthalatta denetim',k=>k.y=='it'&&k.t=='denetim']},a=KURAL.filter(S[ysuz][1]);
+  de(`${S[ysuz][0]}: ${a.length} madde. Bir koda basınca o kodlar listelenir.`);
+  $('son').innerHTML='<div class="suz">'+Object.entries(S).map(([k,v])=>`<button class="b" data-ys="${k}" aria-pressed="${k==ysuz}">${v[0]}</button>`).join('')+'</div>'+(ysuz=='kayit'?'<p class="ipucu">Ayrıca fon kesintisine tabi mallar, organik sertifikalı ürünler ile BM yaptırımı veya miktar kısıtlaması uygulanan ülkelere yapılan ihracat da kayda bağlıdır.</p>':ysuz=='itizin'?'<p class="ipucu">Kullanılmış veya yenileştirilmiş eşyanın ithalatı, koddan bağımsız olarak izne tabidir (İthalat 2026/9).</p>':'')+a.map(k=>krh(k)+`<div class="kls"><small class="ipucu">${k.s?'Kodlar:':'İlgili olabilecek kodlar:'}</small>${k.k.slice(0,10).map(p=>`<button data-kod="${p}">${fmt(p)}</button>`).join('')}${k.k.length>10?`<button data-kod="${k.k.slice(0,300).join(' ')}">${k.k.length} kodun tamamı</button>`:''}</div>`).join('')}
+const btbh=b=>`<div class="btb"><p>${esc(b.t.length>420?b.t.slice(0,420)+'…':b.t)}</p><small>${esc(b.no)}, ${esc(tarih(b.d))}, <span class="k">${fmt(b.c)}</span></small></div>`;
+function ekle(){const b=$('ekle');if(b)b.textContent=liste.includes(E.rows[sec][0])?'Listemden çıkar':'Listeme ekle'}
+function kapat(){sec=-1;$('det').hidden=true;$('det').innerHTML='';$('m').classList.remove('iki');try{history.replaceState(null,'','#')}catch{}
+  document.querySelectorAll('.r[aria-current=true]').forEach(b=>b.setAttribute('aria-current',false))}
+async function kopya(b,t){const o=b.textContent;let s='Kopyalandı';try{await navigator.clipboard.writeText(t)}catch{s='Kopyalanamadı'}b.textContent=s;$('ses').textContent=s;setTimeout(()=>b.textContent=o,1300)}
+function yeni(){if(!SUZ.has(mod))mod='ara';acik.clear();if(sec>=0)kapat();ciz()}
+
+$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(yeni,70)});
+$('q').addEventListener('paste',e=>{const t=e.clipboardData?.getData('text');if(t&&/[\r\n\t]/.test(t)){e.preventDefault();$('q').setRangeText(t.trim().replace(/\s+/g,' '),$('q').selectionStart,$('q').selectionEnd,'end');yeni()}});
+$('fasil').addEventListener('change',yeni);
+$('mac').onclick=()=>{$('menu').showModal();const b=document.querySelector('.nav [aria-current=true]');b&&b.focus()};$('mka').onclick=()=>$('menu').close();$('menu').onclick=e=>{if(e.target==$('menu'))$('menu').close()};
+document.querySelector('.nav').onclick=e=>{const b=e.target.closest('button');if(!b||!E)return;$('menu').open&&$('menu').close();scrollTo(0,0);mod=b.dataset.mod;if(mod=='vergi'){sekme='vergi';store.set('sekme2','vergi')}if(SUZ.has(mod))$('q').value='';if(mod=='btb')$('fasil').value='';acik.clear();if(sec>=0)kapat();ciz()};
+$('ulke').onchange=()=>{ulke=$('ulke').value;store.set('ulke',ulke);if(sec>=0)ac(sec,1);else if(mod=='vergi')ciz()};
+$('orn').onclick=e=>{const b=e.target.closest('button');if(b){mod='ara';$('q').value=b.textContent;$('fasil').value='';yeni()}};
+$('m').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!E)return;const s=b.dataset;
+  if(s.sk)sekmeAc(s.sk);else if(s.ys){ysuz=s.ys;ciz()}else if(s.git){const[m,y]=s.git.split(':');mod=m;if(y)ysuz=y;$('q').value='';if(m=='vergi')sekme='vergi';acik.clear();ciz();scrollTo(0,0)}else if(s.rg){const d=new Date(+rgGun.slice(0,4)||new Date().getFullYear(),(+rgGun.slice(4,6)||new Date().getMonth()+1)-1,(+rgGun.slice(6)||new Date().getDate())+ +s.rg);disVeri?rgAl(gunYaz(d)):(rgGun=gunYaz(d),ciz())}else if('rgs'in s){rgSuz=!rgSuz;ciz()}else if(b.id=='k-al'){const v=kurBul($('i-kd').value);if(v){$('i-kur').value=v.toLocaleString('tr-TR',{maximumFractionDigits:4,useGrouping:false});$('i-kur').dispatchEvent(new Event('input',{bubbles:true}))}}else if(s.by!=null){btbYil=s.by;acik.delete('b');ciz()}else if(s.kod){mod='ara';$('q').value=s.kod.split(' ').map(fmt).join(' ');$('fasil').value='';yeni();scrollTo(0,0)}
+  else if(s.i!=null)ac(+s.i);else if(s.f){$('fasil').value=s.f;yeni();scrollTo(0,0)}
+  else if(s.ac){acik.add(/^[yeb]/.test(s.ac)?s.ac:+s.ac);ciz()}
+  else if(b.id=='b-gun')window.btbDenetle(true);else if(s.k)kopya(b,s.k);else if('kl'in s)kopya(b,liste.map(fmt).join('\n'));
+  else if(b.id=='ekle'){const c=E.rows[sec][0];liste=liste.includes(c)?liste.filter(x=>x!=c):[...liste,c];store.set('liste',liste);ekle();if(mod=='liste')ciz();else $('lbtn').textContent=`Listem (${liste.length})`}});
+addEventListener('keydown',e=>{if(e.key=='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus();$('q').select()}else if(e.key=='Escape'&&sec>=0)kapat()});
+const hashAc=()=>{const m=/^#gtip-(\d+)$/.exec(location.hash);if(m&&E){const i=E.byCode.get(m[1]);if(i!=null&&i!=sec&&E.head[i]>=0)ac(i)}};
+addEventListener('hashchange',hashAc);
+
+(async()=>{try{
+  E=engine(await getir('tarife.json',n=>de(`Tarife cetveli yükleniyor… ${(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:1})} MB`)));
+}catch{de('Cetvel yüklenemedi. Sayfayı yenileyin.');return}
+  $('fasil').insertAdjacentHTML('beforeend',E.rows.filter((r,i)=>r[1]<0&&E.kids[i].length).map(r=>`<option value="${esc(r[0])}">${esc(r[0])} ${esc(r[4].slice(0,60))}</option>`).join(''));
+  if(!$('q').value){$('q').value=store.get('q','');$('fasil').value=store.get('f','')}
+  ciz();hashAc();
+  ustKur();if(disVeri)kurAl();else if(window.GTWEB)yedekKur().then(()=>{kurAn=1;ustKur()});
+  const ek=await Promise.allSettled([getir('eski.json'),getir('btb.json'),getir('ingilizce.json'),getir('igv.json')]);
+  if(ek[0].value)eski=new Map(ek[0].value.map(x=>[x[0],x]));
+  if(ek[1].value)btbKur(ek[1].value);
+  if(ek[2].value)E.setEn(ek[2].value);if(ek[3].value)IGV=new Map(ek[3].value);
+  const s=sec;if(mod!='vergi')ciz();if(s>=0)ac(s,1)})();
+}
+</script></body></html>

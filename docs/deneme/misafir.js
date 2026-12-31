@@ -1,0 +1,4 @@
+// Üyeliksiz deneme sayfası: kayıt istemez, kişisel veri toplamaz. Süresi dolunca kapanır.
+(()=>{const SON=new Date('2027-01-08T00:00:00+03:00'),st=document.createElement('style');st.textContent='#dnm{background:#1c1c1c;color:#fff;padding:10px 16px;font-size:14px;line-height:1.45;text-align:center}#dnm b{color:#ff9a4d}html.bitti body>*:not(#dnm){display:none!important}html.bitti #dnm{background:#000;font-size:18px;padding:30vh 20px}';document.head.append(st);
+const d=document.createElement('div');d.id='dnm';const bitti=Date.now()>=SON;if(bitti)document.documentElement.classList.add('bitti');
+d.innerHTML=bitti?'Bu deneme sayfasının süresi doldu.':'<b>Deneme sayfası.</b> 7 Ocak 2027 sonuna kadar açık. Bilgilerin doğru, eksiksiz veya güncel olduğu garanti edilmez; işlemden önce resmî kaynaktan doğrulayın.';document.body.prepend(d)})();
