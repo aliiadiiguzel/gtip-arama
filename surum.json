@@ -1,9 +1,13 @@
 {
-  "kod": 10,
-  "surum": "2.0",
+  "kod": 17,
+  "surum": "2.7",
+  "iletisim": "aliiadiiguzel@gmail.com",
+  "dogrulama": true,
   "notlar": [
-    "Yeni sekme: Beyanname sorgulama",
-    "E-posta metnini yapıştırınca beyanname numaraları bulunur",
-    "Numaralar notlarıyla birlikte cihazda saklanır"
+    "Uygulamanın yeni adı: MevzuatSor",
+    "Bölümler soldaki menüde gruplandı",
+    "Beyanname sorgusu uygulamanın kendi ekranında",
+    "E-posta doğrulaması, aydınlatma metni ve kullanım koşulları eklendi",
+    "Windows: program dosyasının adı MevzuatSor.exe oldu, yeni kısayol için Kurulum.cmd dosyasını çalıştırın"
   ]
 }
